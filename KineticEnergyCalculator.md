@@ -4,7 +4,7 @@ KineticEnergyCalculator
 
 All data is stored locally on the device. Removing the app does erase all user data.
 There is no automated transfer of data to other devices.
-App requires internet access to handle In-App-Purchases.
+App requires internet access to manage In-App-Purchases related transactions.
 
 ## Hinweise zum Datenschutz
 Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
