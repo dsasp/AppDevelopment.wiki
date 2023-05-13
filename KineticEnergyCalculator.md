@@ -1,5 +1,7 @@
 KineticEnergyCalculator
 
+[Get from AppStore](https://apps.apple.com/de/app/kinetic-energy-calculator/id6448904858)
+
 # English
 
 App to calculate kinetic energy.
