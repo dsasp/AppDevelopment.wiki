@@ -17,7 +17,7 @@ Requires iOS 15.5 and higher. Optimized for iPhones.
 
 All data is stored locally on the device. Removing the app does erase all user data.
 There is no automated transfer of data to other devices.
-App requires internet access to manage In-App-Purchases related transactions.
+App requires internet access to manage In-App-Purchase related transactions.
 
 # Deutsch
 
