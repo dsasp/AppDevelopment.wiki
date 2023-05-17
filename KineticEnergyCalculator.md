@@ -45,3 +45,17 @@ Fonctionne sur iOS 15.5 et supérieur. Optimisé pour iPhone.
 Toutes les données sont enregistrées localement sur l'appareil. La désinstallation de l'application entraîne la suppression de toutes les données de l'utilisateur. 
 Il n'y a pas d'échange automatisé de données avec d'autres appareils. 
 L'application nécessite un accès à Internet pour effectuer/gérer des achats in-app.
+
+# Español
+
+La versión gratuita de la aplicación calcula la energía cinética a partir de la masa y la velocidad.
+
+La Calculadora de energía cinética Pro (disponible como compra dentro de la aplicación) permite además calcular la masa a partir de la energía cinética y la velocidad, y calcular la velocidad a partir de la energía cinética y la masa.
+
+Funciona con iOS 15.5 y superior. Optimizado para iPhone.
+
+## Notas sobre la protección de datos
+
+Todos los datos se almacenan localmente en el dispositivo. Todos los datos del usuario se eliminan al desinstalar la aplicación. 
+No hay intercambio automático de datos con otros dispositivos. 
+La aplicación requiere acceso a Internet para realizar/gestionar compras dentro de la aplicación.
