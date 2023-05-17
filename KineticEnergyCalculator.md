@@ -31,3 +31,17 @@ Läuft auf iOS 15.5 und höher. Optimiert für iPhone.
 Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. 
 Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. 
 Die App benötigt Internet Zugriff um In-App-Käufe zu tätigen/zu verwalten.
+
+# Français
+
+La version gratuite de l'application calcule l'énergie cinétique à partir de la masse et de la vitesse.
+
+Kinetic Energy Calculator Pro (disponible sous forme d'achat in-app) permet en outre de calculer la masse à partir de l'énergie cinétique et de la vitesse, et de calculer la vitesse à partir de l'énergie cinétique et de la masse.
+
+Fonctionne sur iOS 15.5 et supérieur. Optimisé pour iPhone.
+
+## Remarques sur la protection des données
+
+Toutes les données sont enregistrées localement sur l'appareil. La désinstallation de l'application entraîne la suppression de toutes les données de l'utilisateur. 
+Il n'y a pas d'échange automatisé de données avec d'autres appareils. 
+L'application nécessite un accès à Internet pour effectuer/gérer des achats in-app.
