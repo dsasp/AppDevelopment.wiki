@@ -1,3 +1,3 @@
-# Welcome to the AppDevelopment wiki
+# Welcome to my App Development wiki
 
-Pick a page on the right.
+Pick a subject on the right.
