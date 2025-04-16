@@ -14,12 +14,14 @@ All data is stored locally on the device. Removing the app does erase all user d
 
 ### Reporting Issues / Suggestions for improvement
 
-In case app does not work as expected or you want to suggest features you would like to have
-in the app, there are 2 options to report an issue.
+There are 2 options how you can report issues, ask questions about the app or suggest features to improve the app.
 
-Use the contact E-Mail available from the app 'About' screen, or
-Open an issue in this GitHub repository (if you know how to use GitHub)
-Please put the following information into the email / issue:
+<ul>
+<li>Send an E-Mail to the contact E-Mail address available from the 'About' screen</li>
+<li>Open an issue in this GitHub repository (if you know how to use GitHub)</li>
+</ul>
+
+If reporting an issue, please make sure to put the following information into the email / issue:
 <ul>
 <li>Description of issue along w/ a description of the scenario (flow of actions) causing the issue.</li>
 <li>App version (see About screen)</li>
