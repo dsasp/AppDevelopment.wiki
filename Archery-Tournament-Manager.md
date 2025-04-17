@@ -4,9 +4,11 @@
 
 An application to manage archery tournaments.
 
+### Documentation
+
 [Online documentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
 
-Requires MacOS 13.5 and higher. 
+Runs on MacOS devices (with x64 or Apple processor) with MacOS 13.5 or newer. 
 
 ### Link to App Store
 
@@ -39,9 +41,12 @@ If reporting an issue, please make sure to put the following information into th
 
 Eine Anwendung für die Verwaltung von Bogensport Turnieren.
 
+Die Anwendung läuft auf MacOS Geräten (x64 und Apple Prozessoren) mit MacOS 13.5 oder neuer. 
+
+### Dokumentation
+
 [Online Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Dokumentation%E2%80%90Deutsch)
 
-Läuft auf MacOS Geräten mit MacOS 13.5 oder neuer. 
 
 ### Link zum App Store
 
