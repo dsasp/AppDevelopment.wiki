@@ -62,7 +62,7 @@ Falls du ein Problem meldest stelle bitte sicher das folgende Information in der
 </ul>
 
 
-## Change History
+# Change History
 
 #### V1.0.0
 
