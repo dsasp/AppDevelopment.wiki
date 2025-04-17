@@ -8,6 +8,10 @@ An application to manage archery tournaments.
 
 Requires MacOS 13.5 and higher. 
 
+### Link to App Store
+
+coming soon
+
 ### Privacy Information
 
 All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices, but user can transfer selected data to other devices. 
@@ -38,6 +42,10 @@ Eine Anwendung für die Verwaltung von Bogensport Turnieren.
 [Online Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Dokumentation%E2%80%90Deutsch)
 
 Läuft auf MacOS Geräten mit MacOS 13.5 oder neuer. 
+
+### Link zum App Store
+
+bald verfügbar
 
 ### Hinweise zum Datenschutz
 
