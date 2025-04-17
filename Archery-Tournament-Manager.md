@@ -1,6 +1,6 @@
-## English
+# English
 
-Archery Tournament Manager 
+## Archery Tournament Manager 
 
 An application to manage archery tournaments.
 
@@ -28,9 +28,9 @@ If reporting an issue, please make sure to put the following information into th
 <li>MacOS version</li>
 </ul>
 
-## Deutsch
+# Deutsch
 
-Bogensport Turnier Manager 
+## Bogensport Turnier Manager 
 
 Eine Anwendung für die Verwaltung von Bogensport Turnieren.
 
@@ -50,8 +50,8 @@ Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der A
 Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vorschläge zur Verbesserung der App zu machen.
 
 <ul>
-<li>Schicke eine E-Mail an die in der App unter 'Über Bogensport Turnier Manage' angezeigte E-Mail Adresse</li>
-<li>Öffne eine Issue in diesem GitHub repository (falls du dich mit GitHub auskennst)</li>
+<li>Schicke eine E-Mail an die in der App unter 'Über Bogensport Turnier Manager' angezeigte E-Mail Adresse</li>
+<li>Öffne einen Issue in diesem GitHub repository (falls du dich mit GitHub auskennst)</li>
 </ul>
 
 Falls du ein Problem meldest stelle bitte sicher das folgende Information in der E-Mail / im Issue vorhanden ist:
