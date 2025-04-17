@@ -34,7 +34,7 @@ If reporting an issue, please make sure to put the following information into th
 
 Eine Anwendung für die Verwaltung von Bogensport Turnieren.
 
-[Online documentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90Deutsch)
+[Online Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Dokumentation%E2%80%90Deutsch)
 
 Läuft auf MacOS Geräten mit MacOS 13.5 oder neuer. 
 
