@@ -4,11 +4,13 @@
 
 An application to manage archery tournaments.
 
+Application runs on MacOS devices (with x64 or Apple processor) with MacOS 13.5 or newer. 
+
 ### Documentation
 
 [Online documentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
 
-Runs on MacOS devices (with x64 or Apple processor) with MacOS 13.5 or newer. 
+
 
 ### Link to App Store
 
