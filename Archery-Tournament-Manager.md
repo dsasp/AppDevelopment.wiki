@@ -10,7 +10,8 @@ Requires MacOS 13.5 and higher.
 
 ### Privacy Information
 
-All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices. In-App-Purchase and access to documentation require internet access.
+All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices, but user can transfer selected data to other devices. 
+In-App-Purchase and access to documentation require internet access.
 
 ### Reporting Issues / Questions/ Suggestions for improvement
 
@@ -40,9 +41,8 @@ Läuft auf MacOS Geräten mit MacOS 13.5 oder neuer.
 
 ### Hinweise zum Datenschutz
 
-Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. Die App benötigt keinen Internetzugriff *).
-
-*) Die App funktioniert auch offline. Die Verwendung von In-App-Käufen oder das Lesen der Dokumentation erfordert eine Internetverbindung.
+Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Ausgewählte Daten können aber vom Nutzer manuell auf andere Geräte übertragen werden. 
+In-App-Käufe oder das Lesen der Dokumentation erfordert eine Internetverbindung.
 
 
 ### Probleme melden / Fragen / Verbesserungsvorschläge
