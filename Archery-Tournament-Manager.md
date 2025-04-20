@@ -10,9 +10,7 @@ Application runs on MacOS devices (with x64 or Apple processor) with MacOS 13.5 
 
 [Online documentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
 
-
-
-### Link to App Store
+### Link to Apple App Store
 
 coming soon
 
@@ -21,7 +19,7 @@ coming soon
 All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices, but user can transfer selected data to other devices. 
 In-App-Purchase and access to documentation require internet access.
 
-### Reporting Issues / Questions/ Suggestions for improvement
+### Questions, Reporting Issues, Suggestions for improvement
 
 There are 2 options how you can report issues, ask questions about the app or suggest features to improve the app.
 
@@ -49,8 +47,7 @@ Die Anwendung läuft auf MacOS Geräten (x64 und Apple Prozessoren) mit MacOS 13
 
 [Online Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Dokumentation%E2%80%90Deutsch)
 
-
-### Link zum App Store
+### Link zum Apple App Store
 
 bald verfügbar
 
@@ -60,7 +57,7 @@ Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der A
 In-App-Käufe oder das Lesen der Dokumentation erfordert eine Internetverbindung.
 
 
-### Probleme melden / Fragen / Verbesserungsvorschläge
+### Fragen, Probleme melden, Verbesserungsvorschläge
 
 Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vorschläge zur Verbesserung der App zu machen.
 
