@@ -24,7 +24,7 @@ In-App-Purchase and access to documentation require internet access.
 There are 2 options how you can report issues, ask questions about the app or suggest features to improve the app.
 
 <ul>
-<li>Send an E-Mail to the contact E-Mail address available from the 'About' screen</li>
+<li>Send an E-Mail to the contact E-Mail address available from the App 'About' screen</li>
 <li>Open an issue in this GitHub repository (if you know how to use GitHub)</li>
 </ul>
 
