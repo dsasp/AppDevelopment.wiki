@@ -5,3 +5,5 @@ Create your own exercises, manage your training plans, and document your workout
 
 
 ## Privacy Information
+
+All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices. App requires internet access to manage In-App-Purchase related transactions.
