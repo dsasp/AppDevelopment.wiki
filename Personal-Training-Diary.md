@@ -20,7 +20,7 @@ Personal Training Diary läuft auf Geräten mit iOS/iPadOS 26 und höher.
 
 ## Hinweise zum Datenschutz
 
-Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Die App benötigt Internet Zugriff um In-App-Käufe zu tätigen/zu verwalten.
+Alle Daten werden lokal auf dem Gerät gespeichert. Mit der Deinstallation der App werden alle Nutzerdaten gelöscht. Es gibt keinen automatisierten Austausch von Daten mit anderen Geräten. Die App benötigt Internet Zugriff um In-App-Käufe zu tätigen/zu verwalten, und um auf App Aktualisierungen zu prüfen.
 
 ## Unterstützung
 
