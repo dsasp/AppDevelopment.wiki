@@ -6,7 +6,7 @@ Personal Training Diary runs on iOS/iPadOS 26 and higher.
 
 ## Privacy Information
 
-All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices. App requires internet access to manage In-App-Purchase related transactions.
+All data is stored locally on the device. Removing the app does erase all user data. There is no automated transfer of data to other devices. App requires internet access to manage In-App-Purchase related transactions, and to check for app updates.
 
 ## Support
 
