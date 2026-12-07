@@ -2,6 +2,8 @@
 
 ## Archery Tournament Manager 
 
+This app is no longer available.
+
 An application to manage archery tournaments.
 
 Application runs on MacOS devices (with x64 or Apple processor) with MacOS 13.5 or newer. 
@@ -23,6 +25,8 @@ see online documentation
 # Deutsch
 
 ## Bogensport Turnier Manager 
+
+Diese App ist nicht länger verfügbar.
 
 Eine Anwendung für die Verwaltung von Bogensport Turnieren.
 
