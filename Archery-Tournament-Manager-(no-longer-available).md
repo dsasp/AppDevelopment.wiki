@@ -24,7 +24,7 @@ see online documentation
 
 # Deutsch
 
-## Bogensport Turnier Manager 
+## Bogensport Turnier Manager (nicht mehr verfügbar)
 
 Diese App ist nicht länger verfügbar.
 
