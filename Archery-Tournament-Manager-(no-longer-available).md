@@ -1,6 +1,6 @@
 # English
 
-## Archery Tournament Manager 
+## Archery Tournament Manager (no longer available)
 
 This app is no longer available.
 
